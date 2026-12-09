@@ -156,12 +156,14 @@ https://doi.org/10.6084/m9.figshare.35262859
 
 ## License
 
-Software licensing information will be provided upon release.
+The code in this repository, including the training, inference, and data extraction notebooks, is released under the [MIT License](LICENSE).
+
+The [hyperspectral SRS imaging dataset on Figshare](https://doi.org/10.6084/m9.figshare.35262859.v1) is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). If you reuse the dataset, credit the authors, link to the license, and indicate any changes you made.
 
 ## Contact
 
-For questions regarding this research, please contact the authors.
+For questions about the code or dataset, contact King Wai Chiu at [kwchiuac@uw.edu](mailto:kwchiuac@uw.edu).
 
 ## Acknowledgments
 
-This work was conducted at the University of Washington.
+This work was conducted at the University of Washington and supported by the National Institutes of Health (NIH) under grant R21AI183174.
